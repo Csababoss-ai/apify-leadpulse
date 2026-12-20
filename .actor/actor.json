@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "leadpulse-company-tech-stack-contacts",
+  "title": "LeadPulse: Company Enrichment, Tech Stack & Public Contacts",
+  "description": "Enrich any company domain from its live website: company profile, social profiles, public contact emails, key pages, 50+ technology detection (hosting, frameworks, CMS, analytics, payments) and pricing signals. No API keys required.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./INPUT_SCHEMA.json",
+  "output": "./OUTPUT_SCHEMA.json",
+  "dockerfile": "../Dockerfile",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024
+}

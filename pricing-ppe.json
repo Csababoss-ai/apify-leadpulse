@@ -1,0 +1,35 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "events": [
+    {
+      "eventName": "apify-actor-start",
+      "title": "Actor start",
+      "priceUsd": 0.005
+    },
+    {
+      "eventName": "enrich",
+      "title": "Company enrichment",
+      "priceUsd": 0.006
+    },
+    {
+      "eventName": "tech-stack",
+      "title": "Tech-stack detection",
+      "priceUsd": 0.005
+    },
+    {
+      "eventName": "contacts",
+      "title": "Public contact extraction",
+      "priceUsd": 0.006
+    },
+    {
+      "eventName": "pricing-summary",
+      "title": "Pricing page summary",
+      "priceUsd": 0.007
+    },
+    {
+      "eventName": "batch-enrich",
+      "title": "Batch enrichment (up to 5 domains)",
+      "priceUsd": 0.02
+    }
+  ]
+}

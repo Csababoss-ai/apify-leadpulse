@@ -1,0 +1,39 @@
+{
+  "title": "LeadPulse input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Mode",
+      "type": "string",
+      "description": "enrich (company profile, socials, emails, key pages, tech summary), tech-stack (50+ technologies), contacts (public emails, mailto, socials, contact pages), pricing-summary (price points, tiers, billing signals), or batch-enrich (up to 5 domains concurrently per batch).",
+      "enum": [
+        "enrich",
+        "tech-stack",
+        "contacts",
+        "pricing-summary",
+        "batch-enrich"
+      ],
+      "default": "enrich",
+      "editor": "select"
+    },
+    "domains": {
+      "title": "Company domains",
+      "type": "array",
+      "description": "Company domains or URLs, e.g. stripe.com, linear.app, vercel.com. Leave empty to run a demo.",
+      "editor": "stringList",
+      "prefill": [
+        "linear.app"
+      ]
+    },
+    "maxItems": {
+      "title": "Max domains",
+      "type": "integer",
+      "description": "Maximum number of domains to process.",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 100
+    }
+  },
+  "required": []
+}
